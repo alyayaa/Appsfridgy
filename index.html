@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b46a3">
+<meta name="description" content="Fridgy — pencatat kedaluwarsa bahan makanan kulkas dengan pengingat otomatis dan sinkronisasi Supabase.">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Fridgy">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="logofridgy.png">
+<link rel="icon" type="image/png" href="logofridgy.png">
+<title>FRIDGY</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Inter:wght@400;500;600&family=Fraunces:opsz,wght@9..144,700&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="splash">
+  <section class="sp-s sp-s1" id="sp1"><div class="sp-logo">F</div><h1>Fridgy</h1><p>Fresh Food, Less Waste</p><div class="sp-bar"><i></i></div></section>
+  <section class="sp-s sp-s2"><div class="sp-logo">F</div><h1>Fridgy</h1><p>Fresh Food, Less Waste</p></section>
+</div>
+
+<div id="auth">
+  <div class="au-box">
+
+    <div class="au-top">
+      <div class="au-brand">
+        <span class="au-mark">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-3.5-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/><path d="M12 14c0-3 2-5 5.5-5 0 3-2 5-5.5 5z"/><path d="M8 21h8"/></svg>
+        </span>
+      </div>
+      
+      <button type="button" class="au-help" id="au-help">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.4-1 .9-1 1.7M12 17h.01"/></svg>
+        Butuh bantuan?
+      </button>
+    </div>
+
+    <form class="au-card" id="au-login" autocomplete="off">
+      <img src="logofridgy.png" alt="Fridgy" class="au-logo" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+      <div class="au-logo-fb" hidden><span class="au-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-3.5-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/><path d="M12 14c0-3 2-5 5.5-5 0 3-2 5-5.5 5z"/><path d="M8 21h8"/></svg></span><b>Fridgy</b></div>
+      <h1 class="au-title">Mulai dari Sini</h1>
+      <p class="au-sub">Buat akun atau pakai username yang sama agar data kulkas tersinkron di HP &amp; laptop</p>
+
+      <label class="au-label" for="au-lu">Username</label>
+      <input id="au-lu" class="au-input" type="text" maxlength="20" placeholder="Username" autocomplete="username">
+
+      <label class="au-check">
+        <input type="checkbox" id="au-remember" checked>
+        <span>Ingat saya</span>
+      </label>
+
+      <p class="au-msg" id="au-msg" role="alert"></p>
+
+      <button class="au-go" type="submit">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        Masuk
+      </button>
+
+      <p class="au-terms">Dengan membuat akun, kamu menyetujui <a href="#">Ketentuan Layanan</a> dan <a href="#">kebijakan privasi</a>.</p>
+    </form>
+
+    <div class="au-foot">
+      <p>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+        Tersimpan otomatis di perangkat &amp; tersinkron dengan Supabase.
+      </p>
+      <small>© 2026 Fridgy · Kebijakan privasi · Ketentuan layanan</small>
+    </div>
+
+  </div>
+</div>
+
+<div id="avatar">
+  <div class="av-screen">
+    <div class="av-bar"><button class="av-back" id="av-back" aria-label="Kembali">←</button><span>Pilih avatar</span></div>
+    <div class="av-head">
+      <div>
+        <h1 class="av-h1">Pilih avatar kamu!</h1>
+        <p>Pilih avatar yang paling kamu suka, kamu bisa mengubahnya kapan saja.</p>
+      </div>
+      <div class="av-preview" id="av-preview"></div>
+    </div>
+    <div class="av-grid" id="av-grid" role="radiogroup" aria-label="Pilihan avatar"></div>
+    <p class="av-label" id="av-label"></p>
+    <button class="av-btn" id="av-pick">Pilih</button>
+  </div>
+</div>
+
+<div id="app">
+  <header class="top">
+    <div class="top-r1">
+            <button type="button" class="loc" id="loc" aria-label="Fridgy, ke beranda">
+        <img src="logofridgy.png" alt="Fridgy" class="top-logo" onerror="this.hidden=true;this.nextElementSibling.hidden=false">
+        <span class="top-logo-fb" hidden>
+          <span class="au-mark"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-9"/><path d="M12 12c0-3.5-2.5-5.5-6-5.5 0 3.5 2.5 5.5 6 5.5z"/><path d="M12 14c0-3 2-5 5.5-5 0 3-2 5-5.5 5z"/><path d="M8 21h8"/></svg></span>
+          <b>Fridgy</b>
+        </span>
+      </button>
+          <div class="top-actions">
+            <button type="button" class="sync-pill" id="sync-pill" title="Status sinkronisasi database">
+              <i class="sync-dot"></i><span id="sync-label">Lokal</span>
+            </button>
+            <button type="button" class="bell" id="bell" aria-label="Pengingat">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16z"/><path d="M10 21h4"/></svg>
+              <span class="bell-badge" id="bell-dot" hidden>0</span>
+            </button>
+          </div>
+    </div>
+
+    <div class="top-r2">
+      <div class="today">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2.5"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>
+        <span id="date"></span>
+      </div>
+      <button type="button" class="user" id="user" aria-haspopup="true" aria-expanded="false">
+        <span class="avatar" id="av"></span>
+        <span class="user-t"><b id="uname">Username</b><small>Pengguna</small></span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+      </button>
+    </div>
+
+    <div class="menu" id="menu" hidden>
+      <button type="button" id="m-sync">Sinkronkan Supabase</button>
+      <button type="button" id="m-export">Ekspor backup (JSON)</button>
+      <button type="button" id="m-av">Ganti avatar</button>
+      <button type="button" id="logout" class="out">Keluar</button>
+    </div>
+  </header>
+
+  <main id="view"></main>
+</div>
+
+<nav class="nav" aria-label="Navigasi utama">
+  <button type="button" data-tab="home">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/>
+      <rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/>
+      <rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+    Beranda
+  </button>
+  <button type="button" data-tab="fridge">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M12 3l4 2.3v4.6L12 12.2 8 9.9V5.3L12 3z"/>
+      <path d="M6 12.5l4 2.3v4.6L6 21.7 2 19.4v-4.6l4-2.3z"/>
+      <path d="M18 12.5l4 2.3v4.6l-4 2.3-4-2.3v-4.6l4-2.3z"/></svg>
+    Bahan
+  </button>
+  <button type="button" data-act="add">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/></svg>
+    Tambah
+  </button>
+  <button type="button" data-tab="remind">
+    <span class="nav-ico-wrap">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15L6 16z"/><path d="M10 21h4"/></svg>
+      <span class="nav-badge" id="nav-badge" hidden>0</span>
+    </span>
+    Pengingat
+  </button>
+</nav>
+
+<input type="file" id="import-file" accept=".json,.csv,application/json,text/csv" hidden>
+<div class="sheet" id="sheet"></div>
+<div class="toast" id="toast"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="app.js"></script>
+</body>
+</html>
