@@ -33,15 +33,15 @@
   "screenshots": [
     {
       "src": "./Beranda.png",
-      "sizes": "373x222",
+      "sizes": "1290x2796",
       "type": "image/png",
-      "form_factor": "wide"
+      "form_factor": "narrow"
     },
     {
       "src": "./profile.png",
-      "sizes": "373x222",
+      "sizes": "1290x2796",
       "type": "image/png",
-      "form_factor": "wide"
+      "form_factor": "narrow"
     }
   ]
 }
