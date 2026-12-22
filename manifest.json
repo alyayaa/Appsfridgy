@@ -30,4 +30,18 @@
       "purpose": "maskable"
     }
   ]
+"screenshots": [
+  {
+    "src": "./Beranda.png",
+    "sizes": "1080x2400",
+    "type": "image/png",
+    "form_factor": "narrow"
+  },
+  {
+    "src": "./profile.png",
+    "sizes": "1080x2400",
+    "type": "image/png",
+    "form_factor": "narrow"
+  }
+]
 }
