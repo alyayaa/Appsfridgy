@@ -39,7 +39,7 @@
     },
     {
       "src": "./profile.png",
-      "sizes": "1080x2400",
+      "sizes": "373x222",
       "type": "image/png",
       "form_factor": "narrow"
     }
