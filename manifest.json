@@ -35,13 +35,13 @@
       "src": "./Beranda.png",
       "sizes": "373x222",
       "type": "image/png",
-      "form_factor": "narrow"
+      "form_factor": "wide"
     },
     {
       "src": "./profile.png",
       "sizes": "373x222",
       "type": "image/png",
-      "form_factor": "narrow"
+      "form_factor": "wide"
     }
   ]
 }
